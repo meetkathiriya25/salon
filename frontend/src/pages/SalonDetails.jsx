@@ -141,12 +141,12 @@ export default function SalonDetails() {
 
       {/* BOOK NOW BUTTON */}
       <div className="flex justify-center mt-16">
-        <button
-          onClick={() => navigate(`/book/${salon._id}`)}
-          className="bg-black text-white px-10 py-3 cursor-pointer rounded-lg text-lg hover:bg-gray-800 transition"
-        >
-          Book Now
-        </button>
+       <button
+  onClick={() => navigate(`/book/${salon.id}`)}
+  className="bg-black text-white px-10 py-3 cursor-pointer rounded-lg text-lg hover:bg-gray-800 transition"
+>
+  Book Now
+</button>
       </div>
     </div>
     <footer className="w-full border-t mt-20">
