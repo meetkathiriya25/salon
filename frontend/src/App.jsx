@@ -22,6 +22,8 @@ import Profile from "./pages/Profile";
 // Main Pages
 import Home from "./pages/Home";
 import SalonDetails from "./pages/SalonDetails";
+import SalonDetail1 from "./pages/SalonDetail1";
+
 
 export default function App() {
   return (
@@ -56,7 +58,9 @@ export default function App() {
 
         {/* Pages */}
         <Route path="/home" element={<Home />} />
-        <Route path="/salon/:id" element={<SalonDetails />} />
+       <Route path="/salon-details/:id" element={<SalonDetails />} />
+       <Route path="/salon/:id" element={<SalonDetail1 />} />
+
        <Route
   path="/book/:salonId"
   element={

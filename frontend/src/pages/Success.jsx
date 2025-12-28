@@ -158,7 +158,7 @@ export default function Home() {
           {openCity && (
             <div className="mt-3 space-y-2 text-sm">
               {["Surat", "Ahmedabad", "Rajkot"].map((city) => (
-                <label key={city} className="flex items-center gap-2">
+                <label key={city} className="flex items-center  cursor-pointer gap-2">
                   <input
                     type="checkbox"
                     checked={selectedCity === city}
@@ -179,16 +179,16 @@ export default function Home() {
           {/* SERVICE */}
           <div
             onClick={() => setOpenService(!openService)}
-            className="flex justify-between font-semibold cursor-pointer"
+            className="flex justify-between font-semibold "
           >
             <span>Search by Service</span>
             {openService ? <IoIosArrowDown /> : <IoIosArrowUp />}
           </div>
 
           {openService && (
-            <div className="mt-3 space-y-2 text-sm">
+            <div className="mt-3 space-y-2 text-sm  ">
               {["Haircut", "Hair Color", "Pedicure"].map((service) => (
-                <label key={service} className="flex items-center gap-2">
+                <label key={service} className="flex items-center  cursor-pointer gap-2">
                   <input
                     type="checkbox"
                     checked={selectedService === service}
@@ -246,7 +246,7 @@ export default function Home() {
                     onClick={() =>
                       navigate(`/salon/${salon.salonId}`)
                     }
-                    className="mt-3 w-full border py-1.5 rounded-md text-xs hover:bg-gray-50"
+                    className="mt-3 w-full border py-1.5 cursor-pointer rounded-md text-xs hover:bg-gray-50"
                   >
                     View Salon
                   </button>
